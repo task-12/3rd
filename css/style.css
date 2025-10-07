@@ -1,0 +1,191 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+/* background style*/
+.background{
+    background-image: url(../image/backgrond.jpg);
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+/*navbar style*/
+.navbar{
+    background-color: rgba(0, 0, 0, 0.5);
+    position:absolute;
+    top: 0;
+    width: 100%;
+}
+.container-navbar{
+    display: flex;
+    align-items: center;
+    margin-inline: 40px;
+}
+.logo{
+    width: 100px;
+    margin-right: 1300px;
+}
+.logo img{
+    width: 100%;
+}
+.right{
+    font-size: 50px;
+    color: white;
+}
+#check{
+    display: none;
+}
+.lab{
+    cursor: pointer;
+}
+#check:checked ~ .page .navbar ,
+#check:checked ~ .page ,
+#check:checked ~ .page .container .card
+{
+    background-color: black;
+    color: white;
+
+}
+#check:checked ~ .page .container,
+#check:checked ~ .page .container .card{
+    border: 1px solid red;
+}
+#check:checked ~ .page .navbar{
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+/*cards style*/
+.container {  
+    padding: 30px;
+    border-radius: 50px;
+    background-color: rgba(0, 0, 0, 0.5);
+    font-family: "Sofadi One", system-ui;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+
+.card{
+    width: 31%;
+    margin-inline: auto;
+    background-color: #77530a;
+    border-radius: 50px;
+    padding-bottom: 10px;
+    transition: 0.5s;
+}
+.card img{
+    width: 100%;
+    height: 305px;
+    border-radius: 50px;
+}
+.card h2{
+    text-align: center;
+    font-size: 35px;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+/* From Uiverse.io by vinodjangid07 */ 
+.Btn {
+    width: 80%;
+    margin-inline: auto;
+    width: 140px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(to right,#77530a,#ffd277,#77530a,#77530a,#ffd277,#77530a);
+    background-size: 250%;
+    background-position: left;
+    color: #ffd277;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition-duration: 1s;
+    overflow: hidden;
+}
+
+.Btn::before {
+    position: absolute;
+    content: "SUBSCRIBE";
+    color: #ffd277;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 97%;
+    height: 90%;
+    border-radius: 8px;
+    transition-duration: 1s;
+    background-color: rgba(0, 0, 0, 0.842);
+    background-size: 200%;
+}
+
+.Btn:hover {
+    background-position: right;
+    transition-duration: 1s;
+}
+
+.Btn:hover::before {
+    background-position: right;
+    transition-duration: 1s;
+}
+
+.Btn:active {
+    transform: scale(0.95);
+}
+
+@media (max-width: 992px) {
+    .background{
+        background-size: contain;
+        height: 40vh;
+    }
+    .card{
+        width: 47%;
+    }
+    .card h2{
+        font-size: 25px;
+    }
+    .Btn{
+        width: 100px;
+        height: 30px;
+    } 
+}
+@media (max-width: 576px) {
+    .background{
+        background-size: contain;
+        height: 35vh;
+        top: 0;
+        position: relative;
+    }
+    .logo{
+    width: 60px;
+    margin-right:50px;
+    }
+    .right{
+    font-size: 40px;
+    color: white;
+    margin-left: 120px;
+    }
+    .container{
+        width: 100%;
+        margin-inline: auto;
+    }
+    .card{
+        width: 100%;
+    }
+    .card h2{
+        font-size: 25px;
+    }
+    .Btn{
+        width: 100px;
+        height: 30px;
+    } 
+}
+
+
